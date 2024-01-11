@@ -41,7 +41,9 @@ This project follows a clean and well-organized architecture design. The directo
 
 # High level Design (HLD)
 
-
+<p align="center">
+  <img src="https://github.com/gilsaputro/simple_product/assets/124489863/74da8136-a4d8-4cbb-a82d-4206f76cc88a" alt="HLD drawio">
+</p>
 
 ### Architecture Overview
 The system will have the following components:
